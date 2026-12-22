@@ -484,3 +484,6 @@ main h2 { font-weight: 380; }
 .btn--onDark { height: var(--btn-h); padding: 0 var(--s-6); background: #f4f4f1; color: #232a5c; border-color: transparent; }
 .btn--onDark:hover { background: #ffffff; color: #232a5c; }
 .close .btn--onDark, .btn--onDark { width: auto; max-width: max-content; align-self: flex-start; justify-self: start; display: inline-flex; }
+/* Warehouse head image in the same black-and-white look as the start page band */
+.page-head__pic--mono { background: #2b2d33; }
+.page-head__pic--mono img { filter: grayscale(1) contrast(1.06) brightness(.98); }
