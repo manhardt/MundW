@@ -177,7 +177,7 @@ html { accent-color: #232a5c; caret-color: #232a5c; }
 .form__actions { margin-top: var(--s-5); }
 .form .field__error { grid-column: 1 / -1; }
 .field--check .field__error { grid-column: 2; }
-.form__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.form__grid { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .form__grid .f-full { grid-column: 1 / -1; }
 .form__grid .field input:not([type="checkbox"]), .form__grid .field select, .form__grid .field textarea { width: 100%; }
 @media (max-width: 639px) { .form__grid { grid-template-columns: 1fr; } }
