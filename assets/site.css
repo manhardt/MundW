@@ -256,3 +256,7 @@ html { accent-color: #232a5c; caret-color: #232a5c; }
 .mo-ph__areas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); }
 .close__contact { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-6); }
 .mo-ph__areas a { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in oklab, currentColor 45%, transparent); text-underline-offset: 4px; }
+.close__contact > span { white-space: nowrap; }
+/* the chapters share one cell: only the one shown takes the pointer, so its links are never under a hidden one */
+[data-moment="photo-chapters"].is-live .mo-ph__ch { pointer-events: none; }
+[data-moment="photo-chapters"].is-live .mo-ph__ch.is-on, [data-moment="photo-chapters"].is-live .mo-ph__ch.is-on .mo-ph__words { pointer-events: auto; }
