@@ -251,3 +251,8 @@ html { accent-color: #232a5c; caret-color: #232a5c; }
 #anwaelte .tile__head h3 { white-space: nowrap; }
 #anwaelte .tile__titles, #anwaelte .tile__line { hyphens: auto; overflow-wrap: break-word; }
 @media (min-width: 1024px) and (max-width: 1279px) { #anwaelte .tile__titles { font-size: var(--t-small); } }
+
+/* lists of links sit apart by space alone, no separator characters */
+.mo-ph__areas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); }
+.close__contact { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-6); }
+.mo-ph__areas a { text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in oklab, currentColor 45%, transparent); text-underline-offset: 4px; }
