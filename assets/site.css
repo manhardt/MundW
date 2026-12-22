@@ -437,3 +437,40 @@ main h2 { font-weight: 380; }
 
 .footer__credit { opacity: .7; }
 @media (prefers-reduced-motion: reduce) { #anwaelte .tile__media img, #mandat .frame--photo > img { transition: none; } }
+
+/* ================================================================ impeccable pass 3
+   no decorative hairlines: structure comes from space and type, not rules; one corner, square;
+   no glyphs trailing links; names in plain case */
+.lb-hero__lead { padding-top: 0; margin-top: var(--s-6); }
+.lb-hero__lead::before { content: none; }
+.lb-roles { gap: var(--s-6); }
+.lb-roles li, .lb-roles li:last-child { border: 0; padding: 0; }
+.lb-roles__who { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.lb-areas h3 { border: 0; padding-bottom: 0; margin-bottom: var(--s-4); }
+.steps { gap: var(--s-6); }
+.steps li, .steps li:first-child { border: 0; padding: 0; }
+.steps li::before { color: var(--muted); }
+.faq__item, .faq--cols > .faq__item { border: 0 !important; }
+.area-index li a, .plain-list li, .facts-dl div, .docs li { border-bottom: 0; }
+.footer__legal { border-top: 0; }
+.nav { border-bottom-color: transparent; box-shadow: none; }
+/* square corners on every picture and panel, small radius only on controls */
+.frame, .frame--photo, .frame--photo > img, .map, .map img, .contact__map, .form-card, .card, .tile__media, .tile__media img { border-radius: 0 !important; }
+.m-arrow, .link-arrow::after { display: none !important; }
+.link::after { content: none; }
+.map { border-radius: 0; }
+/* subpages: the same rule, no hairlines, square pictures */
+.area-index ul, .docs { border-top: 0; }
+.area-index li a { border-bottom: 0; padding: var(--s-2) 0; }
+.area { border-top: 0; padding: var(--s-8) 0 var(--s-6); }
+.docs li { border-bottom: 0; }
+.docs { display: grid; gap: var(--s-2); }
+.page-head__pic, .page-head__pic img, .profile__media, .profile__media img { border-radius: 0 !important; }
+/* the firm statement carries its screen */
+#kanzlei .lb-statement { font-size: clamp(30px, 2.1vw + 14px, 56px); max-width: 21ch; }
+.lb-roles__what { font-size: clamp(20px, .6vw + 15px, 26px); }
+@media (max-width: 639px) { .steps { gap: var(--s-5); } }
+@media (max-width: 639px) {
+  main > section#mandat.section { padding-top: var(--s-7); padding-bottom: var(--s-7); }
+  #kontakt textarea { min-height: 96px; }
+}
